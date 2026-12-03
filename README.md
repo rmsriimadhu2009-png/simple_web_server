@@ -90,7 +90,9 @@ httpd=HTTPServer(server_address,Myserver)
 httpd.serve_forever()
 ```
 # OUTPUT:
-<img width="1000" height="437" alt="Screenshot 2026-11-19 083125" src="https://github.com/user-attachments/assets/51b65953-c562-4d03-94e1-1109cdc8e341" />
+![alt text](<Screenshot 2026-12-03 114024.png>)
+![alt text](<Screenshot (9).png>)
+
 
 # RESULT:
 The program for implementing simple webserver is executed successfully.
